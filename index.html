@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Policies in Action – H2R Framework</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Chart.js for future interactive charts if required -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- ================= NAVIGATION ================= -->
+  <header class="navbar container flex items-center justify-between py-8">
+    <a href="#home" class="navbar__brand h4">H2R Framework</a>
+
+    <nav class="navbar__menu flex gap-16" aria-label="Primary Navigation">
+      <a href="#overview" class="nav-link btn btn--secondary btn--sm">Overview</a>
+      <a href="#stages" class="nav-link btn btn--secondary btn--sm">Stages</a>
+      <a href="#experience" class="nav-link btn btn--secondary btn--sm">Experience</a>
+      <a href="#technology" class="nav-link btn btn--secondary btn--sm">Technology</a>
+      <a href="#implementation" class="nav-link btn btn--secondary btn--sm">Implementation</a>
+      <a href="#resources" class="nav-link btn btn--secondary btn--sm">Resources</a>
+      <a href="#contact" class="nav-link btn btn--secondary btn--sm">Contact</a>
+    </nav>
+
+    <!-- Site-wide Search -->
+    <div class="navbar__search relative">
+      <label for="searchInput" class="sr-only">Search the site</label>
+      <input type="search" id="searchInput" class="form-control" placeholder="Search…" />
+      <div id="searchResults" class="search-results card hidden"></div>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section id="home" class="hero flex flex-col items-center justify-center text-center">
+    <div class="container">
+      <h1>Policies in Action: Leading Through the Employee Journey</h1>
+      <p class="h5 mt-8 mb-8">Comprehensive Hire-to-Retire (H2R) Process Framework from Hire to Retire</p>
+      <p class="lead mb-8">
+        Our framework provides organisations with practical, evidence-based guidance to design exceptional employee experiences across the entire lifecycle.
+      </p>
+      <div class="flex gap-16 justify-center">
+        <a href="#overview" class="btn btn--primary btn--lg">Explore Framework</a>
+        <a href="#contact" class="btn btn--outline btn--lg">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OVERVIEW ================= -->
+  <section id="overview" class="section container">
+    <h2 class="mb-8">H2R Framework Overview</h2>
+    <p class="mb-8">
+      The Hire-to-Retire (H2R) framework structures the complete employee lifecycle into seven interconnected stages. By aligning policies, technology and people practices across these stages, organisations unlock higher engagement, improved performance and sustainable growth.
+    </p>
+
+    <!-- Circular graphic -->
+    <figure class="card mb-8">
+      <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/b0a09533c9e9bcc868db41952e72b840/9bf45d28-4662-496e-bfe6-c85c6e9b9a4b/53554636.png" alt="Comprehensive H2R Employee Lifecycle circular chart" style="width:100%;height:auto" />
+      <figcaption class="px-16 py-8">Figure 1: The seven-stage H2R Employee Lifecycle (Attraction → Offboarding)</figcaption>
+    </figure>
+
+    <h3 class="mb-8">Key Benefits</h3>
+    <ul class="list">
+      <li>Enhanced employer brand and talent pipeline</li>
+      <li>Higher employee engagement and retention</li>
+      <li>Data-driven decision-making through integrated technology</li>
+      <li>Streamlined processes reducing cost-to-serve</li>
+      <li>Consistent employee experience from day one to retirement</li>
+    </ul>
+  </section>
+
+  <!-- ================= STAGES ================= -->
+  <section id="stages" class="section section--alt">
+    <div class="container">
+      <h2 class="mb-16">Stage-by-Stage Deep Dive</h2>
+
+      <!-- Progress navigation for stages -->
+      <ol class="stage-progress flex gap-8 mb-16">
+        <li><a href="#stage-attraction" class="btn btn--secondary btn--sm">01 Attraction</a></li>
+        <li><a href="#stage-recruitment" class="btn btn--secondary btn--sm">02 Recruitment</a></li>
+        <li><a href="#stage-onboarding" class="btn btn--secondary btn--sm">03 Onboarding</a></li>
+        <li><a href="#stage-performance" class="btn btn--secondary btn--sm">04 Performance</a></li>
+        <li><a href="#stage-engagement" class="btn btn--secondary btn--sm">05 Engagement</a></li>
+        <li><a href="#stage-career" class="btn btn--secondary btn--sm">06 Career</a></li>
+        <li><a href="#stage-offboarding" class="btn btn--secondary btn--sm">07 Offboarding</a></li>
+      </ol>
+
+      <!-- Accordion container -->
+      <div class="accordion" id="stageAccordion">
+        <!-- ================== Stage 1 ================== -->
+        <details id="stage-attraction">
+          <summary class="h5">Attraction & Employer Branding</summary>
+          <div class="card__body">
+            <p class="mb-8"><strong>Objective:</strong> Build a compelling reputation that consistently attracts top talent.</p>
+            <h6>Key Activities</h6>
+            <ul>
+              <li>Employer branding strategy</li>
+              <li>Talent sourcing & communities</li>
+              <li>Recruitment marketing campaigns</li>
+              <li>Company culture showcase</li>
+              <li>Candidate experience design</li>
+            </ul>
+            <h6>Best Practices</h6>
+            <ul>
+              <li>Develop authentic EVP (Employer Value Proposition)</li>
+              <li>Leverage social & digital channels</li>
+              <li>Craft inclusive job descriptions</li>
+              <li>Feature real employee stories</li>
+            </ul>
+            <h6>Technology Solutions</h6>
+            <ul>
+              <li>Applicant Tracking Systems (ATS)</li>
+              <li>Recruitment marketing platforms</li>
+              <li>Social media management tools</li>
+              <li>Career site builders</li>
+            </ul>
+            <h6>Metrics & KPIs</h6>
+            <ul>
+              <li>Brand awareness score</li>
+              <li>Talent pipeline strength</li>
+              <li>Application volume & quality</li>
+            </ul>
+            <h6>Common Challenges</h6>
+            <ul>
+              <li>Standing out in competitive markets</li>
+              <li>Measuring employer brand ROI</li>
+              <li>Ensuring message authenticity</li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- ================== Stage 2 ================== -->
+        <details id="stage-recruitment">
+          <summary class="h5">Recruitment & Selection</summary>
+          <div class="card__body">
+            <p><strong>Objective:</strong> Systematically identify and secure best-fit talent.</p>
+            <h6>Key Activities</h6>
+            <ul>
+              <li>Job analysis & description</li>
+              <li>Sourcing & talent mapping</li>
+              <li>Screening & assessments</li>
+              <li>Structured interviews</li>
+              <li>Background verification & offer management</li>
+            </ul>
+            <h6>Best Practices</h6>
+            <ul>
+              <li>Bias-free selection techniques</li>
+              <li>Candidate-centric communication</li>
+              <li>Legal & regulatory compliance</li>
+            </ul>
+            <h6>Technology Solutions</h6>
+            <ul>
+              <li>ATS integrations</li>
+              <li>Video interviewing tools</li>
+              <li>Psychometric & skills assessments</li>
+              <li>Background check services</li>
+            </ul>
+            <h6>Metrics & KPIs</h6>
+            <ul>
+              <li>Time-to-hire / cost-per-hire</li>
+              <li>Quality-of-hire index</li>
+              <li>Candidate satisfaction (NPS)</li>
+            </ul>
+            <h6>Common Challenges</h6>
+            <ul>
+              <li>Hiring speed vs. quality</li>
+              <li>Reducing unconscious bias</li>
+              <li>Maintaining candidate engagement</li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- ================== Stage 3 ================== -->
+        <details id="stage-onboarding">
+          <summary class="h5">Onboarding & Integration</summary>
+          <div class="card__body">
+            <p><strong>Objective:</strong> Integrate employees quickly and effectively so they become productive and engaged.</p>
+            <h6>Key Activities</h6>
+            <ul>
+              <li>Pre-boarding (equipment, paperwork)</li>
+              <li>Orientation programmes</li>
+              <li>Role-specific training plans</li>
+              <li>Culture immersion events</li>
+              <li>Buddy / mentor assignment</li>
+            </ul>
+            <h6>Best Practices</h6>
+            <ul>
+              <li>Start before day one</li>
+              <li>Set clear 30-60-90 goals</li>
+              <li>Provide continuous feedback loops</li>
+              <li>Solicit new-hire feedback</li>
+            </ul>
+            <h6>Technology Solutions</h6>
+            <ul>
+              <li>HRIS & digital onboarding platforms</li>
+              <li>E-signature & task management</li>
+              <li>Learning Management Systems (LMS)</li>
+            </ul>
+            <h6>Metrics & KPIs</h6>
+            <ul>
+              <li>Time-to-productivity</li>
+              <li>Early attrition / new-hire retention</li>
+              <li>Onboarding satisfaction</li>
+            </ul>
+            <h6>Common Challenges</h6>
+            <ul>
+              <li>Information overload</li>
+              <li>Cross-functional coordination</li>
+              <li>Remote / hybrid onboarding</li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- ================== Stage 4 ================== -->
+        <details id="stage-performance">
+          <summary class="h5">Performance & Development</summary>
+          <div class="card__body">
+            <p><strong>Objective:</strong> Enable continuous performance improvement and capability growth.</p>
+            <h6>Key Activities</h6>
+            <ul>
+              <li>SMART goal setting & alignment</li>
+              <li>Quarterly / continuous check-ins</li>
+              <li>Skill gap assessments</li>
+              <li>Personal development plans</li>
+              <li>Coaching & feedback culture</li>
+            </ul>
+            <h6>Best Practices</h6>
+            <ul>
+              <li>Continuous feedback vs. annual reviews</li>
+              <li>Recognition linked to values</li>
+              <li>Development-oriented conversations</li>
+            </ul>
+            <h6>Technology Solutions</h6>
+            <ul>
+              <li>Performance management suites</li>
+              <li>360-degree feedback tools</li>
+              <li>Learning platforms & micro-learning</li>
+            </ul>
+            <h6>Metrics & KPIs</h6>
+            <ul>
+              <li>Goal achievement rate</li>
+              <li>Performance rating distribution</li>
+              <li>Learning hours per employee</li>
+              <li>Engagement score uplift</li>
+            </ul>
+            <h6>Common Challenges</h6>
+            <ul>
+              <li>Manager capability & bias</li>
+              <li>Linking performance to rewards</li>
+              <li>Tracking development impact</li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- ================== Stage 5 ================== -->
+        <details id="stage-engagement">
+          <summary class="h5">Engagement & Retention</summary>
+          <div class="card__body">
+            <p><strong>Objective:</strong> Foster deep employee commitment and reduce regretted attrition.</p>
+            <h6>Key Activities</h6>
+            <ul>
+              <li>Pulse & annual surveys</li>
+              <li>Recognition & reward programs</li>
+              <li>Well-being and flexibility initiatives</li>
+              <li>Competitive compensation & benefits</li>
+              <li>Inclusive culture building</li>
+            </ul>
+            <h6>Best Practices</h6>
+            <ul>
+              <li>Act on survey insights quickly</li>
+              <li>Personalise recognition</li>
+              <li>Empower managers as engagement owners</li>
+            </ul>
+            <h6>Technology Solutions</h6>
+            <ul>
+              <li>Employee engagement platforms</li>
+              <li>Reward & recognition software</li>
+              <li>Benefits & wellness portals</li>
+            </ul>
+            <h6>Metrics & KPIs</h6>
+            <ul>
+              <li>Engagement index</li>
+              <li>Voluntary turnover / retention</li>
+              <li>eNPS (Employee Net Promoter Score)</li>
+            </ul>
+            <h6>Common Challenges</h6>
+            <ul>
+              <li>Translating feedback into action</li>
+              <li>Addressing burnout & well-being</li>
+              <li>Maintaining culture in rapid growth</li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- ================== Stage 6 ================== -->
+        <details id="stage-career">
+          <summary class="h5">Career Progression</summary>
+          <div class="card__body">
+            <p><strong>Objective:</strong> Support employees’ long-term growth and internal mobility.</p>
+            <h6>Key Activities</h6>
+            <ul>
+              <li>Internal mobility marketplace</li>
+              <li>Succession & talent reviews</li>
+              <li>Leadership development tracks</li>
+              <li>Cross-functional projects</li>
+              <li>Mentoring & coaching programmes</li>
+            </ul>
+            <h6>Best Practices</h6>
+            <ul>
+              <li>Transparent career paths</li>
+              <li>Stretch assignments & gig work</li>
+              <li>Diverse talent pipelines</li>
+            </ul>
+            <h6>Technology Solutions</h6>
+            <ul>
+              <li>Talent marketplaces</li>
+              <li>Succession planning tools</li>
+              <li>Learning experience platforms</li>
+            </ul>
+            <h6>Metrics & KPIs</h6>
+            <ul>
+              <li>Internal promotion rate</li>
+              <li>Leadership bench strength</li>
+              <li>Career satisfaction scores</li>
+            </ul>
+            <h6>Common Challenges</h6>
+            <ul>
+              <li>Career path clarity</li>
+              <li>Equitable advancement</li>
+              <li>Measuring skill progression</li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- ================== Stage 7 ================== -->
+        <details id="stage-offboarding">
+          <summary class="h5">Offboarding & Transition</summary>
+          <div class="card__body">
+            <p><strong>Objective:</strong> Ensure positive exits while retaining knowledge and employer brand advocates.</p>
+            <h6>Key Activities</h6>
+            <ul>
+              <li>Exit interviews & surveys</li>
+              <li>Knowledge transfer & documentation</li>
+              <li>Asset return & access removal</li>
+              <li>Alumni network engagement</li>
+              <li>Boomerang hiring strategies</li>
+            </ul>
+            <h6>Best Practices</h6>
+            <ul>
+              <li>Analyse exit data for trends</li>
+              <li>Celebrate contributions</li>
+              <li>Facilitate seamless transitions</li>
+            </ul>
+            <h6>Technology Solutions</h6>
+            <ul>
+              <li>HRIS offboarding workflows</li>
+              <li>Digital knowledge bases</li>
+              <li>Alumni management platforms</li>
+            </ul>
+            <h6>Metrics & KPIs</h6>
+            <ul>
+              <li>Knowledge retention index</li>
+              <li>Boomerang re-hire rate</li>
+              <li>Alumni engagement</li>
+            </ul>
+            <h6>Common Challenges</h6>
+            <ul>
+              <li>Capturing tacit knowledge</li>
+              <li>Compliance & data security</li>
+              <li>Maintaining brand ambassadorship</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EMPLOYEE EXPERIENCE ================= -->
+  <section id="experience" class="section container">
+    <h2 class="mb-8">Employee Experience Design</h2>
+    <p class="mb-8">Designing delightful, human-centred experiences requires a deep understanding of employee personas, moments that matter and touchpoints across the lifecycle.</p>
+
+    <h3>Journey Mapping Principles</h3>
+    <ul class="mb-8">
+      <li>Empathy-driven persona development</li>
+      <li>Holistic view of physical, digital & cultural touchpoints</li>
+      <li>Quantitative & qualitative data integration</li>
+      <li>Iterative co-creation with employees</li>
+    </ul>
+
+    <!-- Journey Map Image -->
+    <figure class="card mb-8">
+      <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/b0a09533c9e9bcc868db41952e72b840/365b8d2a-a2b7-4bb4-a341-7ffd20277617/0b210122.png" alt="Employee journey mapping timeline chart" style="width:100%;height:auto" />
+      <figcaption class="px-16 py-8">Figure 2: Emotional journey across key lifecycle phases</figcaption>
+    </figure>
+
+    <h3>Touchpoint Analysis Framework</h3>
+    <p>Break down each stage into micro-moments and assess:</p>
+    <ul>
+      <li>Employee need & expectation</li>
+      <li>Current emotional state</li>
+      <li>Process & policy alignment</li>
+      <li>Technology enablement</li>
+    </ul>
+  </section>
+
+  <!-- ================= TECHNOLOGY ================= -->
+  <section id="technology" class="section section--alt">
+    <div class="container">
+      <h2 class="mb-8">Technology & Digital Transformation</h2>
+      <p class="mb-8">A connected HR technology stack enables seamless data flow, automation and analytics.</p>
+
+      <div class="grid tech-grid">
+        <!-- Core HRIS -->
+        <div class="card">
+          <div class="card__body">
+            <h4>Core HRIS</h4>
+            <ul>
+              <li>Workday</li>
+              <li>SAP SuccessFactors</li>
+              <li>BambooHR</li>
+              <li>ADP</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Recruitment -->
+        <div class="card">
+          <div class="card__body">
+            <h4>Recruitment</h4>
+            <ul>
+              <li>Greenhouse</li>
+              <li>Lever</li>
+              <li>SmartRecruiters</li>
+              <li>iCIMS</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Learning & Development -->
+        <div class="card">
+          <div class="card__body">
+            <h4>Learning & Development</h4>
+            <ul>
+              <li>Cornerstone</li>
+              <li>Docebo</li>
+              <li>LinkedIn Learning</li>
+              <li>Coursera</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Performance Management -->
+        <div class="card">
+          <div class="card__body">
+            <h4>Performance & Feedback</h4>
+            <ul>
+              <li>15Five</li>
+              <li>Lattice</li>
+              <li>Culture Amp</li>
+              <li>Glint</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Engagement -->
+        <div class="card">
+          <div class="card__body">
+            <h4>Collaboration & Engagement</h4>
+            <ul>
+              <li>Slack</li>
+              <li>Microsoft Teams</li>
+              <li>Bonusly</li>
+              <li>TINYpulse</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="mt-8">Implementation Considerations</h3>
+      <ul>
+        <li>Integration strategy & data model design</li>
+        <li>Change management & user adoption</li>
+        <li>Governance & data privacy</li>
+        <li>Automation & AI opportunities</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= IMPLEMENTATION ================= -->
+  <section id="implementation" class="section container">
+    <h2 class="mb-8">H2R Implementation Guide</h2>
+    <p class="mb-8">A phased approach reduces risk and maximises adoption.</p>
+
+    <!-- Timeline / phases -->
+    <div class="implementation-phases grid">
+      <!-- Phase 1 -->
+      <div class="card">
+        <div class="card__header"><h4>Assessment & Planning (2–3 months)</h4></div>
+        <div class="card__body">
+          <ul>
+            <li>Current state assessment</li>
+            <li>Gap analysis & prioritisation</li>
+            <li>Stakeholder alignment workshops</li>
+            <li>Resource & budget planning</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Phase 2 -->
+      <div class="card">
+        <div class="card__header"><h4>Design & Development (3–4 months)</h4></div>
+        <div class="card__body">
+          <ul>
+            <li>Process & policy design</li>
+            <li>Technology selection & RFP</li>
+            <li>Training material creation</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Phase 3 -->
+      <div class="card">
+        <div class="card__header"><h4>Pilot Implementation (2–3 months)</h4></div>
+        <div class="card__body">
+          <ul>
+            <li>Pilot group selection</li>
+            <li>Process testing & feedback</li>
+            <li>Refinement & iteration</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Phase 4 -->
+      <div class="card">
+        <div class="card__header"><h4>Full Roll-out (6–12 months)</h4></div>
+        <div class="card__body">
+          <ul>
+            <li>Phased deployment strategy</li>
+            <li>Change management & comms</li>
+            <li>User training & support</li>
+            <li>Performance monitoring</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Phase 5 -->
+      <div class="card">
+        <div class="card__header"><h4>Optimisation (Ongoing)</h4></div>
+        <div class="card__body">
+          <ul>
+            <li>Continuous improvement cycles</li>
+            <li>Analytics & insights reviews</li>
+            <li>Technology upgrades</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="mt-8">Critical Success Factors</h3>
+    <ul>
+      <li>Visible executive sponsorship</li>
+      <li>Clear & consistent communication</li>
+      <li>Stakeholder engagement at all levels</li>
+      <li>Robust training & support</li>
+    </ul>
+  </section>
+
+  <!-- ================= RESOURCES ================= -->
+  <section id="resources" class="section section--alt">
+    <div class="container">
+      <h2 class="mb-8">Resources & Tools</h2>
+      <p class="mb-8">Practical assets to accelerate your H2R journey.</p>
+
+      <div class="grid resource-grid">
+        <!-- Templates -->
+        <div class="card">
+          <div class="card__body">
+            <h4>Templates & Checklists</h4>
+            <p>Download ready-to-use templates for job descriptions, onboarding plans, survey calendars and more.</p>
+            <button class="btn btn--primary btn--sm" onclick="window.print()">Print / Save</button>
+          </div>
+        </div>
+        <!-- Assessments -->
+        <div class="card">
+          <div class="card__body">
+            <h4>Maturity Assessment</h4>
+            <p>Self-evaluate your current lifecycle practices and identify priority areas for improvement.</p>
+          </div>
+        </div>
+        <!-- Best Practice Guides -->
+        <div class="card">
+          <div class="card__body">
+            <h4>Best Practice Guides</h4>
+            <p>Step-by-step guides grounded in research and real-world case studies.</p>
+          </div>
+        </div>
+        <!-- Benchmarks -->
+        <div class="card">
+          <div class="card__body">
+            <h4>Industry Benchmarks</h4>
+            <p>Compare your metrics against industry standards to set realistic, data-driven goals.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section container">
+    <h2 class="mb-8">Contact & Feedback</h2>
+    <p class="mb-8">Have questions or need support implementing the H2R framework? Let us know.</p>
+
+    <form id="contactForm" class="grid contact-form">
+      <div class="form-group">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" id="name" class="form-control" required />
+      </div>
+      <div class="form-group">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" id="email" class="form-control" required />
+      </div>
+      <div class="form-group full-width">
+        <label for="message" class="form-label">Message</label>
+        <textarea id="message" rows="6" class="form-control" required></textarea>
+      </div>
+      <button type="submit" class="btn btn--primary">Submit</button>
+      <p id="formStatus" class="status status--success hidden mt-8">Thank you! Your message has been sent.</p>
+    </form>
+  </section>
+
+  <footer class="py-16 text-center">
+    <p class="small">© 2025 H2R Framework. Built for educational purposes.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
